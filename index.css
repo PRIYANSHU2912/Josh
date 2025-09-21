@@ -1,0 +1,455 @@
+* {
+    margin: 0;
+    padding: 0;
+    max-height: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* body{
+    position: relative;
+} */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 27rem; */
+    gap: 15rem;
+    padding-top: 2rem;
+    /* border: 1px solid black; */
+    /* padding-left: 10rem; */
+    /* padding-right: 1.5rem; */
+}
+
+.logo {
+    /* max-width: 120px;
+    max-height: 55px; */
+
+}
+
+.navlinks {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: black;
+    border-radius: 4px;
+    transition: all 0.6s ease;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.navlinks a.active {
+    background: #FFB400;
+    color: black;
+    border-radius: 5px;
+}
+
+.homespan {
+    color: #FFB400;
+}
+.desc{
+    color: #767676;
+
+}
+button {
+    outline: none;
+    border: none;
+    box-shadow: none;
+    color: #2B2B2B;
+    text-decoration: none;
+    max-width: 9rem;
+    padding: 0.5rem 0.8rem;
+    background-color: #FFB400;
+    display: flex;
+    gap: 0.2rem;
+    justify-content: center;
+    align-items: center;
+    border-radius:5px ;
+    font-weight: 650;
+}
+.arrowimg{
+    padding: 0.5rem;
+}
+
+
+.home {
+  margin-top: 6rem;
+  display: flex;
+  gap: 1rem;
+  padding-left: 6rem;
+  position: relative; 
+}
+.hometext{
+    display: flex;
+    flex-direction: column;
+    gap: 3.8rem;
+}
+.naming{
+    color: #2B2B2B;
+    font-weight: bold;
+    font-size: 2.5rem;
+    max-width: 28rem;
+}
+.desc{
+    padding-right: 2rem;
+}
+
+
+
+
+
+.float{
+    max-height: 20px;
+    position: absolute;
+}
+
+/* Floating image positions */
+#img1 {
+  left: 5%;
+  top: -15%;
+}
+
+#img2 {
+  top: -4%;
+  right: 33%;
+}
+
+#img3 {
+  top: 70%;
+  left: 40%;
+}
+
+#img4 {
+  top: 90%;
+  left: 10%;
+}
+
+#img5 {
+  top: 1.5%;
+  right: 6.5%;
+}
+
+#img6 {
+  top: 88%;
+  right: 4.8%;
+}
+
+#img7 {
+  top: 78%;
+  right: 30%;
+}
+
+.scroll{
+    margin-top: 4rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+.profile{
+    background-color: white;
+    max-width: 20rem;
+    padding: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.imgprof{
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+.project{
+    background: #F0F0F6;
+    padding-top: 4rem;
+}
+.projecttitle{
+    color:  #767676;
+    font-size: 1rem;
+    max-width: 36rem;
+    text-align: center;
+}
+.protit{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+h2{
+    font-size: 1.7rem;
+}
+.projectgrid{
+    margin-top: 3rem;
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2.3rem;
+    padding: 0 8rem;
+}
+.gridsec {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;   
+}
+.gridsec span{
+    font-size: 0.9rem;
+    border-radius: 10px;
+    padding: 0.3rem 0.7rem;
+    background: #EFEFEF;
+}
+
+.gridcont{
+    max-width: 22rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.8rem;
+    box-shadow: 5px 5px 10px 0px #0000001A;
+
+}
+.gridcontent{
+    background-color: white;
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+   padding: 1rem ;
+    border-radius: 0.8rem;
+}
+.griddes{
+    color:  #767676;
+    font-size: 0.9rem;
+}
+.gridti{
+    color: #2B2B2B;
+
+}
+
+
+
+.scroll-container {
+  overflow: hidden;
+  width: 80%; /* thoda chhota rakho taki side cards peek kare */
+  margin: 2rem auto;
+  position: relative;
+}
+
+.scroll-track {
+    display: flex;
+    gap: 1rem;
+    /* Add this line to start the animation */
+    animation: scroll-left 15s linear infinite;
+}
+
+@keyframes scroll-left {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        /* This will move the track to the left by the total width of your three profiles plus the gaps. */
+        /* You may need to adjust this value based on your exact layout. */
+        transform: translateX(calc(-3 * 300px - 3 * 1rem)); 
+    }
+}
+
+.profile {
+  flex: 0 0 300px; /* har card ki width fix */
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background: #FFDE8D;
+
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #FFB400; /* Yellow for the active dot */
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 35rem;
+    height: 50rem;
+}
+form{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 35rem;
+    padding: 1.4rem;
+    height: 41rem;
+}
+label{
+    color:  #767676;
+    font-size: 0.9rem;
+
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+input,textarea{
+    background-color: #F0F0F6;
+    border: none;
+    padding: 0.8rem;
+    resize: none;
+}
+input:focus {
+  outline: none;
+}
+textarea{
+    height: 17rem;
+}
+.contacti {
+    display: flex;
+    justify-content: center;
+
+    /* Change this line */
+    align-items: stretch; /* This makes all children have the same height */
+    
+    background: #F0F0F6;
+    padding-top: 4rem;
+    gap: 2rem;
+    padding-left: 6.5rem ;
+}
+
+.contact2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* Adds space between the cards */
+    width: 32rem;
+    /* Optional: Remove border to match the other side's style */
+    border: none;
+}
+.contin{
+     color: #767676;
+     font-size: 0.9rem;
+}
+.contd{
+    color: #767676;
+    font-size: 1.1rem;
+}
+.contcard{
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+.cardcont{
+    max-width: 25rem;
+    background-color: white;
+    padding-top: 1rem;
+}
+.contimg{
+    border-radius: 50%;
+    text-align: center;
+    margin-top: 1rem;
+}
+.contimg img{
+    
+    padding: 0.7rem;
+    border-radius: 50%;
+    background-color: #FFB400;
+
+}
+.desccont{
+    display: flex;
+    padding: 0.7rem 1rem;
+    /* border: 1px solid black; */
+    align-items: center;
+    justify-content: space-between;
+}
+
+.imgs{
+    
+    background: #F0F0F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5.2rem;
+    /* border: 1px solid black; */
+    /* margin-top: -1rem; */
+    padding-bottom: 2rem;
+}
+.remain{
+    background: #F0F0F6;
+}
+#remimg{
+    padding-left: 7rem;
+}
+.a{
+    font-size: 0.8rem;
+}
+footer{
+    padding: 0 7rem;
+    padding-top: 4rem;
+    display: flex;
+    gap: 20rem;
+}
+.foot{
+    display:flex ;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+.foot2{
+    display: flex;
+    gap: 5rem;
+}
+.foot3{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.footlist{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+.footlistIMG{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.copy{
+    text-align: center;
+    padding-bottom: 3rem;
+    font-size: 0.8rem;
+    color: #767676;
+    padding-top: 2rem;
+
+}
